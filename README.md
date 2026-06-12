@@ -21,7 +21,7 @@
 
 ```
 cd <就活フォルダ>
-git clone https://github.com/<owner>/<repo>.git .claude/skills
+git clone https://github.com/idadada1223/claude-code-es-skills.git .claude/skills
 ```
 
 既に `.claude/skills` がある場合は、`es/` と `es-update/` の2フォルダをその中にコピーしてください。
